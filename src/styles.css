@@ -1,9 +1,33 @@
 @import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
 
-.font-headline{
-    font-family: 'Stack Sans Headline', sans-serif;
-}
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 @import 'tailwindcss';
 
+:root {
+    /* Fonts */
+    --font-headline: 'Stack Sans Headline', sans-serif;
 
+    --font-inter: 'Inter', sans-serif;
+
+    /* Colors */
+    --color-primary: #10B981;
+
+    --color-on-primary-text: #00422B;
+    --color-on-primary-text-variant: #006C49;
+
+    --color-secundary: #0F172A;
+}
+
+@theme {
+    /* Fonts */
+    --font-headline: var(--font-headline);
+    --font-inter: var(--font-inter);
+    
+    /* Colors */
+    --color-primary: var(--color-primary);
+    --color-on-primary-text: var(--color-on-primary-text);
+    --color-on-primary-text-variant: var(--color-on-primary-text-variant);
+    --color-secundary: var(--color-secundary);
+
+}

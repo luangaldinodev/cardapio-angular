@@ -1,14 +1,101 @@
 <main>
-    <header class="border border-neutral-500/30">
-        <div class="w-7xl mx-auto flex items-center justify-between py-6">
-            <h1 class="text-2xl font-semibold font-headline italic text-orange-700">Cardápio Digital</h1>
-            <nav>
-                <a routerLink="/">Home</a>
-                <a routerLink="/cardapio">Cardápio</a>
-                <a routerLink="/contato">Contato</a>
+    <header class="fixed top-0 w-full z-50 bg-neutral-100/80 ">
+        <div class="w-7xl backdrop-blur-md  mx-auto flex items-center justify-between py-6">
+            <h1 class="text-2xl font-semibold font-headline text-secundary">G2A <span
+                    class="text-on-primary-text-variant">Digital</span></h1>
+            <nav class="flex items-center gap-6">
+                <a routerLink="/" class="font-inter font-semibold text-secundary/70 hover:text-primary">Functions</a>
+                <a routerLink="/cardapio"
+                    class="font-inter font-semibold text-secundary/70 hover:text-primary">Plans</a>
+                <a routerLink="/contato" class="font-inter font-semibold text-secundary/70 hover:text-primary">Contact
+                    us</a>
+                <a routerLink="/contato" class="font-inter font-semibold text-secundary/70 hover:text-primary">FAQ</a>
             </nav>
+            <a routerLink="/"
+                class="font-inter font-semibold text-on-primary-text bg-primary px-6 py-2 rounded-lg">Start Now</a>
         </div>
     </header>
+
+    <section>
+        <div class="w-7xl px-10 py-35 mx-auto flex items-center justify-between">
+
+            <div class="w-1/2 flex flex-col gap-4">
+                <h2 class="font-semibold font-headline text-secundary text-5xl md:text-6xl">
+                    Transform your restaurant's menu into a <span class="text-on-primary-text-variant">digital
+                        experience.</span></h2>
+                <p class="text-secundary text-xl">Increase the efficiency of your service and modernize your space with
+                    smart QR codes and real-time management.</p>
+
+                <div class="flex items-center gap-4 mt-4">
+                    <a routerLink="/"
+                        class="bg-on-primary-text-variant text-white font-headline font-bold py-4 px-8 rounded-2xl hover:-translate-y-1 transition-transform duration-300 shadow-xl">
+                        Start now
+                    </a>
+                    <a routerLink="/"
+                        class="bg-transparent border border-outline-variant/30 text-primary font-headline font-bold py-4 px-8 rounded-2xl hover:bg-white transition-colors duration-300">
+                        Request demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="w-1/2 flex items-center justify-end">
+                <img ngSrc="./assets/img/hero.png" alt="Imagem de um cardápio digital"
+                    class="rounded-2xl shadow-2xl rotate-3 hover:rotate-0 transition-all duration-300 ease-in-out"
+                    width="450" height="450" priority />
+                <!-- <img src="assets/images/hero.png" > -->
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="w-7xl px-10 py-5 mx-auto flex items-center justify-between">
+
+            <div class="w-1/2 flex items-center justify-start">
+                <img ngSrc="./assets/img/hero.png" alt="Imagem de um cardápio digital" class="rounded-2xl shadow-2xl"
+                    width="450" height="450" priority />
+                <!-- <img src="assets/images/hero.png" > -->
+            </div>
+
+            <div class="w-1/2 flex flex-col gap-8">
+                <h2 class="font-semibold font-headline text-secundary text-3xl md:text-4xl">Digital architecture for the
+                    success of your business.</h2>
+                <p class="text-secundary/80 text-xl">Our platform is not just an online PDF. It's an intelligent management
+                    system that allows your customers to explore dishes with high-definition photos, detailed
+                    descriptions, and allergen filters.</p>
+
+                <div class="flex flex-col gap-4">
+
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-on-primary-text-variant">
+                            check_circle
+                        </span>
+                        <span class="text-secundary font-semibold">Cost reduction with printing</span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-on-primary-text-variant">
+                            check_circle
+                        </span>
+                        <span class="text-secundary font-semibold">Total agility in price updates</span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-on-primary-text-variant">
+                            check_circle
+                        </span>
+                        <span class="text-secundary font-semibold">Intuitive interface for all ages</span>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="h-screen"></section>
+
 </main>
 
 
